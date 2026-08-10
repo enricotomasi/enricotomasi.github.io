@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1786369359|3131731849';
+const CACHE_VERSION = '1786369972|3744758453';
 /** @type {string} */
 const CACHE_PREFIX = 'RaccattaMonitorG-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
