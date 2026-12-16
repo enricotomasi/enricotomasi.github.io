@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrico Tomasi | Progetti software e giochi</title>
+<meta name="description" content="Progetti di Enrico Tomasi: WizControl per controllare le lampadine WiZ da Windows e Raccatta Monitor, un gioco arcade gratuito da giocare nel browser.">
+<link rel="canonical" href="https://enricotomasi.github.io/">
+<meta name="theme-color" content="#f5f2eb">
+<style>
+:root{color-scheme:light;--bg:#f5f2eb;--ink:#17211e;--muted:#46544d;--line:#c8cec5;--paper:#fffdf8;--accent:#13513e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+.wrap{width:min(100% - 2.5rem,65rem);margin-inline:auto}
+header .wrap,footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.45rem 1rem;padding-block:1.2rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);margin-top:4.5rem;color:var(--muted)}
+main{padding-block:clamp(2.6rem,7vw,5.6rem) 0}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.brand{font-weight:750;color:var(--ink);text-decoration:none}
+.tag{color:var(--accent);font:700 .77rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.085em}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.65rem,8vw,5.4rem);line-height:1.05;letter-spacing:-.065em;margin:.4rem 0 1rem}
+.lede{color:var(--muted);max-width:37rem;font-size:clamp(1.05rem,2.4vw,1.3rem)}
+.projects{margin-top:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:1.2rem;margin-bottom:.75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+article{border:1px solid var(--line);background:var(--paper);border-radius:1rem;padding:clamp(1.15rem,4vw,1.7rem);display:flex;flex-direction:column;align-items:flex-start}
+h3{font-size:clamp(1.55rem,4vw,2.15rem);line-height:1.2;letter-spacing:-.045em;margin:.45rem 0 .7rem}
+article p:not(.tag){color:var(--muted);margin-bottom:1.1rem}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;margin-top:auto}
+.primary{border-radius:.55rem;background:var(--accent);padding:.55rem .8rem;color:white;text-decoration:none;font-weight:650}
+.primary:hover{background:#0b3e2e}
+@media(max-width:27rem){.wrap{width:calc(100% - 1.5rem)}footer{margin-top:2.6rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">Enrico Tomasi</a><a href="https://github.com/enricotomasi">Profilo GitHub</a></div></header>
+<main class="wrap">
+<p class="tag">Progetti personali</p>
+<h1>Enrico Tomasi</h1>
+<p class="lede">Piccoli programmi per risolvere problemi pratici e qualche gioco fatto per divertimento.</p>
+<section class="projects" aria-labelledby="progetti">
+<h2 id="progetti">Due progetti da provare</h2>
+<div class="grid">
+<article>
+<p class="tag">01 · Windows / domotica</p>
+<h3>WizControl</h3>
+<p>Trova e controlla le lampadine smart WiZ da Windows, sulla tua rete locale. Puoi regolare luminosità, temperatura del bianco e colore sui modelli che li supportano.</p>
+<div class="links"><a class="primary" href="https://github.com/enricotomasi/WizControl/releases/tag/v1.0.3">Scarica per Windows</a><a href="https://github.com/enricotomasi/WizControl">Codice e istruzioni</a></div>
+</article>
+<article>
+<p class="tag">02 · Gioco / browser</p>
+<h3>Raccatta Monitor</h3>
+<p>È il tuo primo giorno in ufficio e dalle finestre piovono monitor. Prendi l’ombrello e raccattane più che puoi: da stagista a CEO, un monitor alla volta.</p>
+<div class="links"><a class="primary" href="/RaccattaMonitor/">Gioca nel browser</a><a href="https://github.com/enricotomasi/RaccattaMonitorGame">Codice e versione Windows</a></div>
+</article>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Enrico Tomasi</span><a href="https://github.com/enricotomasi?tab=repositories">Tutti i repository</a></div></footer>
+</body>
+</html>
