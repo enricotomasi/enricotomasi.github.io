@@ -7,8 +7,8 @@
   <meta name="description" content="Insert Chaos, un arcade originale in dieci quadri.">
   <link rel="icon" type="image/png" href="./cabinet.png">
   <title>Insert Chaos</title>
-  <script type="module" crossorigin src="./assets/index-CGg-81rn.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BmInyL2Q.css">
+  <script type="module" crossorigin src="./assets/index-DMbni4xJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Df4wpERe.css">
 </head>
 <body>
   <main class="cabinet">
@@ -44,12 +44,9 @@
         <div class="glass" aria-hidden="true"></div>
       </div>
     </section>
-    <div id="touch" aria-label="Comandi a schermo" hidden>
-      <div class="dpad">
-        <button data-control="up" type="button" aria-label="Su">▲</button>
-        <button data-control="left" type="button" aria-label="Sinistra">◀</button>
-        <button data-control="down" type="button" aria-label="Giù">▼</button>
-        <button data-control="right" type="button" aria-label="Destra">▶</button>
+    <div id="touch" role="group" aria-label="Comandi a schermo" hidden>
+      <div id="joystick" role="group" aria-label="Joystick di movimento">
+        <span id="joystick-thumb" aria-hidden="true"></span>
       </div>
       <button data-control="action" type="button" aria-label="Azione">A</button>
     </div>
@@ -57,7 +54,7 @@
       <div class="key-guide"><span>↑ ↓ ← →</span> / WASD <i></i> <span>SPACE</span> AZIONE <i></i> <span>P</span> PAUSA</div>
       <div class="settings">
         <button id="sound" type="button" aria-pressed="true">SUONO ON</button>
-        <button id="touch-toggle" type="button" aria-pressed="false">TOUCH OFF</button>
+        <button id="touch-toggle" type="button" aria-pressed="false" hidden>TOUCH OFF</button>
       </div>
     </footer>
   </main>
