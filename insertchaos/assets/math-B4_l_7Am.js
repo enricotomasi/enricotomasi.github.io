@@ -1,0 +1,1 @@
+const x=(s,a,o)=>Math.max(a,Math.min(s,o)),c=(s,a)=>(s%a+a)%a,m=(s,a,o,t=o)=>Math.abs(s.x-a.x)<o&&Math.abs(s.y-a.y)<t,n=(s,a,o)=>s+(a-s)*o,y=[{x:0,y:-1},{x:-1,y:0},{x:0,y:1},{x:1,y:0}];export{y as a,n as b,x as c,c as m,m as o};
