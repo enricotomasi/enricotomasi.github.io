@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08091c">
+  <meta name="description" content="Insert Chaos, un arcade originale in dieci quadri.">
+  <link rel="icon" type="image/png" href="./cabinet.png">
+  <title>Insert Chaos</title>
+  <script type="module" crossorigin src="./assets/index-CGg-81rn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BmInyL2Q.css">
+</head>
+<body>
+  <main class="cabinet">
+    <header class="masthead">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">▣</span> INSERT <b>CHAOS</b></div>
+      <button id="pause" class="icon-button" type="button" aria-label="Pausa" hidden>Ⅱ</button>
+    </header>
+    <section class="frame" aria-label="Cabinato di Insert Chaos">
+      <div id="screen">
+        <div id="game"></div>
+        <div id="hud" aria-label="Stato della partita" hidden>
+          <div>PUNTI <strong id="score">000000</strong></div>
+          <div>VITE <strong id="lives">5</strong></div>
+          <div>QUADRO <strong id="stage">01</strong></div>
+          <div>CICLO <strong id="cycle">01</strong></div>
+        </div>
+        <div id="notice" role="status" hidden></div>
+        <div id="tip" role="status" hidden></div>
+        <section id="panel" aria-live="polite">
+          <div class="pane" id="pane">
+            <div class="kicker" id="kicker">ARCADE / 01</div>
+            <h1 id="heading"><span>INSERT</span><em>CHAOS</em></h1>
+            <div id="illustration" aria-hidden="true"></div>
+            <p id="description">Recupera i CRT. Sopravvivi al caos.</p>
+            <ol id="guide" aria-label="I dieci quadri" tabindex="0" hidden></ol>
+            <div id="record">RECORD <strong id="high">000000</strong></div>
+            <div class="actions">
+              <button id="primary" type="button" disabled>PLAY <span aria-hidden="true">▶</span></button>
+              <button id="secondary" type="button">HOW TO PLAY</button>
+            </div>
+          </div>
+        </section>
+        <div class="glass" aria-hidden="true"></div>
+      </div>
+    </section>
+    <div id="touch" aria-label="Comandi a schermo" hidden>
+      <div class="dpad">
+        <button data-control="up" type="button" aria-label="Su">▲</button>
+        <button data-control="left" type="button" aria-label="Sinistra">◀</button>
+        <button data-control="down" type="button" aria-label="Giù">▼</button>
+        <button data-control="right" type="button" aria-label="Destra">▶</button>
+      </div>
+      <button data-control="action" type="button" aria-label="Azione">A</button>
+    </div>
+    <footer>
+      <div class="key-guide"><span>↑ ↓ ← →</span> / WASD <i></i> <span>SPACE</span> AZIONE <i></i> <span>P</span> PAUSA</div>
+      <div class="settings">
+        <button id="sound" type="button" aria-pressed="true">SUONO ON</button>
+        <button id="touch-toggle" type="button" aria-pressed="false">TOUCH OFF</button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
