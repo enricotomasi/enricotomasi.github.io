@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enricotomasi.github.io/sitemap.xml

@@ -4,7 +4,8 @@
   const list = document.getElementById('repo-list');
   const search = document.getElementById('repo-search');
   const status = document.getElementById('repo-status');
-  const play = {'insert-chaos':'./insertchaos/','raccattamonitorgame':'./RaccattaMonitor/'};
+  const play = {'insert-chaos':'./insertchaos/','raccattamonitorgame':'./RaccattaMonitor/v1.1.0/','scraporithm':'https://scraporithm.enricotomasi.it/'};
+  const gameDescriptions = {'insert-chaos':'Arcade 2D ispirato ai classici del retrogaming, con 10 quadri in un’unica partita.', 'scraporithm':'Duelli di robot programmabili in Python: allenamento, multiplayer, diretta e replay.'};
   const valid = repo => repo && repo.private === false && repo.owner?.login?.toLowerCase() === owner && /^[\w.-]+$/.test(repo.name) && (!repo.visibility || repo.visibility === 'public');
   function filter() {
     const q=search.value.trim().toLocaleLowerCase('it');
@@ -17,7 +18,7 @@
     const article=document.createElement('article');article.className='repo-card';
     const h=document.createElement('h3'), a=document.createElement('a');
     a.href=`https://github.com/${owner}/${encodeURIComponent(repo.name)}`;a.textContent=repo.name;h.append(a);article.append(h);
-    const p=document.createElement('p');p.textContent=repo.description || 'Nessuna descrizione.';article.append(p);
+    const p=document.createElement('p');p.textContent=gameDescriptions[repo.name.toLowerCase()] || repo.description || 'Nessuna descrizione.';article.append(p);
     const path=play[repo.name.toLowerCase()];if(path){const link=document.createElement('a');link.className='repo-play';link.href=path;link.textContent='▶ Gioca';article.append(link);}
     const meta=document.createElement('div');meta.className='repo-meta';meta.textContent=[repo.language,repo.archived?'Archiviato':null,repo.fork?'Fork':null].filter(Boolean).join(' · ') || 'Repository GitHub';article.append(meta);
     return article;
