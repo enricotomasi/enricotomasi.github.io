@@ -684,11 +684,7 @@ const Engine = (function () {
 	Engine.load = function (basePath, size) {
 		if (loadPromise == null) {
 			loadPath = basePath;
-			loadPromise = preloader.loadPromise(loadPath + ".bin", size, true).then(response => {
-  if (!globalThis.DecompressionStream) throw Error("Please update your browser to play.");
-  const bytes = response.body.pipeThrough(new DecompressionStream("gzip"));
-  return new Response(bytes, {headers: {"Content-Type":"application/wasm"}});
-});
+			loadPromise = preloader.loadPromise(`${loadPath}.wasm`, size, true);
 			requestAnimationFrame(preloader.animateProgress);
 		}
 		return loadPromise;
